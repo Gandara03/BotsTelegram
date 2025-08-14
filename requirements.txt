@@ -1,0 +1,20 @@
+# Dependencias principales para los bots de Telegram
+requests>=2.31.0
+python-telegram-bot>=20.7
+python-dotenv>=1.0.0
+
+# Selenium para web scraping
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# Google Generative AI para el bot de videos
+google-generativeai>=0.3.0
+
+# Utilidades adicionales
+asyncio
+logging
+datetime
+time
+os
+re
+json 
